@@ -59,7 +59,7 @@ If a build reports `Invalid environment: NEXT_PUBLIC_ANALYTICS_MODE`, check the 
 
 ## Vercel deployment
 
-The checked-in `vercel.json` selects the `nextjs` framework, runs `npm run build`, and leaves the output directory on framework defaults. In Vercel project settings, use the repository root (`.`), the Next.js preset and automatic output detection. The Next.js adapter reads the production `distDir` (`.next-production`) from `next.config.ts` and packages prerendered routes, APIs and middleware together.
+The checked-in `vercel.json` selects the `nextjs` framework, runs `npm run build`, and sets the output directory to `.next-production`, matching this project's production `distDir` in `next.config.ts`. In Vercel project settings, use the repository root (`.`), the Next.js preset and `.next-production` output. The framework adapter packages prerendered routes, APIs and middleware together. The output path must be explicit because Vercel's packaging phase can otherwise look for `.next` even after the production build writes `.next-production`.
 
 A project set to **Other** can finish `next build` successfully while publishing only `public/`. This produces Vercel's platform `404 NOT_FOUND` on `/` and `/api/health`, even though the build lists application pages. Correct the framework/output settings and create a new production deployment. Changing settings alone does not rebuild an existing deployment. See [Vercel build configuration](https://vercel.com/docs/builds/configure-a-build).
 
