@@ -402,7 +402,8 @@ divine-darshan/
 |   |   |   |-- components/
 |   |   |   |   |-- abhishek-effect.tsx
 |   |   |   |   |-- jaladhari.tsx
-|   |   |   |   `-- samagri-world.tsx
+|   |   |   |   |-- samagri-world.tsx
+|   |   |   |   `-- shivling-water-surface.tsx
 |   |   |   |-- domain/
 |   |   |   |   |-- offering-layout.ts
 |   |   |   |   |-- physical-rituals.ts

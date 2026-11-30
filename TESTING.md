@@ -41,6 +41,10 @@ The suite uses installed Google Chrome with SwiftShader and chooses low graphics
 
 ## Additional device and integration checks
 
+The Jal Abhishek browser checks also observe the water shader's real WebGL uniform uploads: time progresses during pouring, stays at zero for reduced motion, and stops uploading after release. Screenshots capture the visible surface rivulets and basin runoff. The existing pointer, keyboard and mobile touch tests verify that the new surface rendering preserves ritual controls.
+
+Water-flow update verification: production build, TypeScript, lint and all 31 unit checks passed. The existing desktop ritual, keyboard/isolation, mobile touch and reference-asset checks passed. After correcting a scalar-uniform synchronization issue caught by the new test, the final mobile touch and both normal/reduced-motion shader checks passed (3/3). Screenshot review confirmed visible rivulets and basin ripples. These checks do not establish real-device FPS.
+
 - Profile actual Android hardware and verify Safari/Firefox WebGL2 rendering. Browser emulation does not replace physical touch-device testing.
 - Install a licensed recording as documented in `public/audio/README.md`; check playback and verified cue timing against that recording. No authentic recordings are bundled.
 - Configure PostgreSQL and exercise progress GET/PUT, payload validation, cookie separation, and database failures. Local mode remains usable without a database.
