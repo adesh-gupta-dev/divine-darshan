@@ -31,7 +31,9 @@ test('metrics retain only daily histogram fields and reject extra private data',
  assert.deepEqual(parseMetric({metric:'LCP',value:1200,category:'experience'}),{metric:'LCP',category:'experience',bucket:'good'});assert.equal(parseMetric({metric:'LCP',value:1200,category:'experience',deity:'shiva'}),null);assert.equal(parseMetric({metric:'INP',value:Infinity,category:'information'}),null);assert.equal(parseMetric({metric:'INP',value:-1,category:'information'}),null);assert.equal(parseMetric({metric:'private_ritual',value:1,category:'experience'}),null);
 });
 test('environment validation allows missing optional services but rejects unsafe formats without echoing values',()=>{
- assert.deepEqual(validateEnvironment({}),[]);assert.deepEqual(validateEnvironment({SITE_URL:'https://darshan.adeshgupta.site',NEXT_PUBLIC_ANALYTICS_MODE:'off',DATABASE_URL:''}),[]);
+ assert.deepEqual(validateEnvironment({}),[]);
+ for(const mode of ['off','ga4','gtm'])assert.deepEqual(validateEnvironment({SITE_URL:'https://darshan.adeshgupta.site',NEXT_PUBLIC_ANALYTICS_MODE:mode,DATABASE_URL:''}),[]);
+ assert.ok(validateEnvironment({NEXT_PUBLIC_ANALYTICS_MODE:'htm'}).some(error=>error.includes('gtm (Google Tag Manager)')));
  for(const input of [{SITE_URL:'https://user:PRIVATE@example.com'},{SITE_URL:'http://example.com'},{NEXT_PUBLIC_ANALYTICS_MODE:'PRIVATE'},{SENTRY_DSN:'PRIVATE'},{FEEDBACK_WEBHOOK_URL:'http://127.0.0.1'}]){const errors=validateEnvironment(input);assert.ok(errors.length);assert.ok(!errors.join().includes('PRIVATE'));}
 });
 test('request bodies are bounded even without a content-length header and rate buckets are finite',async()=>{

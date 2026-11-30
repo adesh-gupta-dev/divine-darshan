@@ -55,6 +55,8 @@ Check `/`, all eight `/temple/{id}` pages, `/hi/temple/ganesh`, `/sitemap.xml`, 
 
 The app currently emits `noindex` and robots `Disallow: /`. After deployment and content review, set `INDEXING_ENABLED=true`, rebuild and redeploy. Check both HTML robots metadata and response `X-Robots-Tag`; neither should contain `noindex` on public pages. Preference pages, APIs and interaction query URLs remain excluded intentionally. Avoid carrying staging headers into production at a proxy.
 
+If a build reports `Invalid environment: NEXT_PUBLIC_ANALYTICS_MODE`, check the hosting environment as well as your local `.env`. The value must be exactly `off`, `ga4`, or `gtm`. Google Tag Manager uses `gtm`; `htm` is a typo. Enter the value without surrounding quotation marks in a hosting dashboard, save it for the relevant deployment environment, then rebuild/redeploy. Editing the ignored local `.env` does not update hosting settings. This configuration error can appear while Next collects `/_not-found` because the root layout reads the shared configuration.
+
 ## Google discovery
 
 1. Add `https://darshan.adeshgupta.site/` as a Search Console **URL-prefix** property. Use the HTML meta token in `SEARCH_CONSOLE_VERIFICATION`, rebuild, deploy and click Verify in the account. Alternatively choose a Domain property and add Google's exact DNS TXT record using your DNS provider. DNS verification does not require an application token.
