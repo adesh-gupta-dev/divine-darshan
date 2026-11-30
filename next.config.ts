@@ -1,0 +1,3 @@
+import type { NextConfig } from 'next';
+const config: NextConfig = {reactStrictMode:true,poweredByHeader:false,productionBrowserSourceMaps:false,compress:true,distDir:process.env.NODE_ENV==='production'?'.next-production':process.env.NEXT_DIST_DIR??'.next',images:{loader:'custom',loaderFile:'./src/lib/images/static-image-loader.ts',deviceSizes:[480,768,1200],imageSizes:[320]},async headers(){return [{source:'/:asset(previews|og|icons|models|textures)/:path*',headers:[{key:'Cache-Control',value:'public, max-age=86400, stale-while-revalidate=604800'},{key:'X-Content-Type-Options',value:'nosniff'}]}];}};
+export default config;

@@ -1,0 +1,23 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+model Progress {
+  id String @id
+  step Int @default(0)
+  completed Boolean @default(false)
+  updatedAt DateTime @updatedAt
+}
+
+// Anonymous daily histogram counts. No IPs, URLs, sessions or shrine names.
+model DailyMetric {
+  day String
+  metric String
+  category String
+  bucket String
+  count Int @default(0)
+  @@id([day, metric, category, bucket])
+}

@@ -1,0 +1,3 @@
+import nextEnv from '@next/env';
+nextEnv.loadEnvConfig(process.cwd());
+try{const {readEnvironment}=await import('../../src/config/environment.ts');const {siteConfig,integrations}=readEnvironment(process.env);console.log(JSON.stringify({canonicalOrigin:siteConfig.origin,indexingEnabled:siteConfig.indexable,contactConfigured:!!siteConfig.contact,searchConsoleTokenConfigured:!!siteConfig.verification,analyticsMode:integrations.mode,analyticsReady:integrations.analytics,clarityReady:integrations.clarity,monitoringReady:integrations.monitoring,aggregateMetricsEnabled:integrations.metrics,feedbackConfigured:integrations.feedback,serverProgressAvailable:integrations.serverProgress},null,2));}catch(error){console.error(error.message);process.exitCode=1;}

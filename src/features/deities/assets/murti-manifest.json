@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "assets": {
+    "ganesh": {
+      "desktop": "/models/murtis/ganesh/desktop.glb?v=d4f706f5e2d1",
+      "mobile": "/models/murtis/ganesh/mobile.glb?v=eb515ff66bfb",
+      "displayScale": 2.6,
+      "forehead": [
+        0,
+        0.78,
+        0.1273
+      ],
+      "source": "https://commons.wikimedia.org/wiki/File:Ganesha,_10th_-_11th_C_CE_-_3D_model_by_Minneapolis_Institute_of_Art_-_Sketchfab.stl",
+      "license": "CC0-1.0 geometry; generated reference-inspired texture artwork",
+      "reviewedBy": "Codex: four rendered views and both LODs; reference-color application requested by user",
+      "variant": {
+        "id": "javanese-scan-reference-colours",
+        "accessoryMode": "integral",
+        "iconography": "Historic Javanese seated four-armed Ganesh scan. The original integral rosary, axe, tusk and sweet bowl remain.",
+        "limitations": "Reference-inspired painted colors only. The pose, headdress and carved accessories differ from the user's photo; there is no lotus, abhaya palm or mouse. View projection may show localized stretching around deeply carved areas."
+      }
+    },
+    "vishnu": {
+      "desktop": "/models/murtis/vishnu/desktop.glb?v=9a03b5dfe39a",
+      "mobile": "/models/murtis/vishnu/mobile.glb?v=ec851a0be700",
+      "displayScale": 2.6,
+      "forehead": [
+        0,
+        0.8518951921844378,
+        0.0516430561951563
+      ],
+      "source": "scripts/sculpt-deities.mjs",
+      "license": "Project-owned geometry; generated surface artwork",
+      "reviewedBy": "Codex: front, back, both sides and both LODs",
+      "variant": {
+        "id": "painted-parametric-vishnu",
+        "accessoryMode": "separate",
+        "iconography": "Standing, crowned, four-armed Vishnu with serene human proportions. Upper right holds Sudarshana chakra, upper left shankha; lower hands hold gada and lotus. Include traditional draped garments, sacred thread and jewellery. Four anatomically coherent arms, not eight, and no flute or bow.",
+        "limitations": "Custom parametric sculpture with generated surface artwork. Localized texture projection and simplified anatomy remain; this is not a photogrammetric scan or a hand-sculpted master."
+      },
+      "mobileForehead": [
+        0,
+        0.8518951921844378,
+        0.05171797457238403
+      ]
+    },
+    "lakshmi": {
+      "desktop": "/models/murtis/lakshmi/desktop.glb?v=1192b5fc3020",
+      "mobile": "/models/murtis/lakshmi/mobile.glb?v=7db4bcc510a5",
+      "displayScale": 2.6,
+      "forehead": [
+        0,
+        0.8291175192483888,
+        0.05931448736041933
+      ],
+      "source": "scripts/sculpt-deities.mjs",
+      "license": "Project-owned geometry; generated surface artwork",
+      "reviewedBy": "Codex: front, back, both sides and both LODs",
+      "variant": {
+        "id": "painted-parametric-lakshmi",
+        "accessoryMode": "separate",
+        "iconography": "Four-armed Lakshmi seated gracefully on a lotus. Upper hands hold lotuses; lower right gives varada mudra and lower left supports a wealth vessel. Peaceful feminine face, traditional sari, crown and temple jewellery. Realistic hands and carved fabric folds, no weapons or masculine facial hair.",
+        "limitations": "Custom parametric sculpture with generated surface artwork. Localized texture projection and simplified anatomy remain; this is not a photogrammetric scan or a hand-sculpted master."
+      },
+      "mobileForehead": [
+        0,
+        0.8291175192483888,
+        0.059725943549166716
+      ]
+    },
+    "durga": {
+      "desktop": "/models/murtis/durga/desktop.glb?v=05605aacafd1",
+      "mobile": "/models/murtis/durga/mobile.glb?v=5ecc0e578734",
+      "displayScale": 2.6,
+      "forehead": [
+        0.0007660516825254871,
+        0.794006548481376,
+        0.04943773312410438
+      ],
+      "source": "scripts/sculpt-deities.mjs",
+      "license": "Project-owned geometry; generated surface artwork",
+      "reviewedBy": "Codex: front, back, both sides and both LODs",
+      "variant": {
+        "id": "painted-parametric-durga",
+        "accessoryMode": "separate",
+        "iconography": "Eight-armed Durga in a peaceful protective temple-sculpture form with a lion beside the integral base. Exactly eight arms; trident, chakra, sword, conch, lotus, bow, arrow and a blessing gesture. Traditional sari, crown and ornaments. Keep weapon grips and lion anatomy coherent. No gore, demon battle scene or aggressive fantasy armour.",
+        "limitations": "Custom parametric sculpture with generated surface artwork. Localized texture projection and simplified anatomy remain; this is not a photogrammetric scan or a hand-sculpted master."
+      },
+      "mobileForehead": [
+        0.0007660516825254871,
+        0.794006548481376,
+        0.041070966878773985
+      ]
+    },
+    "hanuman": {
+      "desktop": "/models/murtis/hanuman/desktop.glb?v=ff408232e886",
+      "mobile": "/models/murtis/hanuman/mobile.glb?v=9dbb8c787657",
+      "displayScale": 2.6,
+      "forehead": [
+        0,
+        0.8518951921844378,
+        0.051657094940781856
+      ],
+      "source": "scripts/sculpt-deities.mjs",
+      "license": "Project-owned geometry; generated surface artwork",
+      "reviewedBy": "Codex: front, back, both sides and both LODs",
+      "variant": {
+        "id": "painted-parametric-hanuman",
+        "accessoryMode": "separate",
+        "iconography": "Standing two-armed Hanuman, realistic anthropomorphic vanara with a recognisable monkey muzzle and long curved tail, respectful peaceful expression. A traditional gada in one hand and a blessing gesture in the other. Crown, sacred thread, dhoti, armlets and jewellery. Neither a cartoon monkey nor a human face with an attached snout.",
+        "limitations": "Custom parametric sculpture with generated surface artwork. Localized texture projection and simplified anatomy remain; this is not a photogrammetric scan or a hand-sculpted master."
+      },
+      "mobileForehead": [
+        0,
+        0.8518951921844378,
+        0.05070294709701206
+      ]
+    },
+    "krishna": {
+      "desktop": "/models/murtis/krishna/desktop.glb?v=e33461efe1aa",
+      "mobile": "/models/murtis/krishna/mobile.glb?v=fab53a4637ea",
+      "displayScale": 2.6,
+      "forehead": [
+        0,
+        0.8042499256555128,
+        0.04898171299971177
+      ],
+      "source": "scripts/sculpt-deities.mjs",
+      "license": "Project-owned geometry; generated surface artwork",
+      "reviewedBy": "Codex: front, back, both sides and both LODs",
+      "variant": {
+        "id": "painted-parametric-krishna",
+        "accessoryMode": "separate",
+        "iconography": "Two-armed Krishna standing in a restrained traditional tribhanga pose, both hands naturally holding a horizontal bansuri at the lips. Peaceful youthful human face, peacock feather in the crown, draped dhoti and ornate jewellery. Accurate flute grip and fingers. No extra arms, conch, chakra or oversized fantasy feather.",
+        "limitations": "Custom parametric sculpture with generated surface artwork. Localized texture projection and simplified anatomy remain; this is not a photogrammetric scan or a hand-sculpted master."
+      },
+      "mobileForehead": [
+        0,
+        0.8042499256555128,
+        0.04719412773823539
+      ]
+    },
+    "ram": {
+      "desktop": "/models/murtis/ram/desktop.glb?v=5500a71f7a9e",
+      "mobile": "/models/murtis/ram/mobile.glb?v=506570ae96bd",
+      "displayScale": 2.6,
+      "forehead": [
+        0,
+        0.8518951921844378,
+        0.0516430561951563
+      ],
+      "source": "scripts/sculpt-deities.mjs",
+      "license": "Project-owned geometry; generated surface artwork",
+      "reviewedBy": "Codex: front, back, both sides and both LODs",
+      "variant": {
+        "id": "painted-parametric-ram",
+        "accessoryMode": "separate",
+        "iconography": "Standing two-armed Rama, serene dignified human proportions, traditional crown, dhoti, sacred thread and temple jewellery. Hold a curved bow in the left hand and a single arrow in the right, with a quiver behind the shoulder. Detailed back and bow string. No flute, extra arms, monkey face or aggressive combat pose.",
+        "limitations": "Custom parametric sculpture with generated surface artwork. Localized texture projection and simplified anatomy remain; this is not a photogrammetric scan or a hand-sculpted master."
+      },
+      "mobileForehead": [
+        0,
+        0.8518951921844378,
+        0.05135673103288185
+      ]
+    }
+  }
+}

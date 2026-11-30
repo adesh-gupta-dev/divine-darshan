@@ -1,0 +1,788 @@
+{
+  "vishnu": {
+    "desktop": {
+      "technicalPassed": true,
+      "lod": "desktop",
+      "triangles": 30776,
+      "bytes": 2221716,
+      "bounds": {
+        "min": [
+          -0.24178289132358777,
+          0,
+          -0.17409283730582598
+        ],
+        "max": [
+          0.24178289132358777,
+          1,
+          0.17409283730582598
+        ]
+      },
+      "textures": [
+        {
+          "name": "Painted_surface_AO_roughness_metallic",
+          "width": 2048,
+          "height": 2048,
+          "format": "webp"
+        },
+        {
+          "name": "Peach_gold_red_yellow_painted_basecolor",
+          "width": 2048,
+          "height": 2048,
+          "format": "webp"
+        },
+        {
+          "name": "Normal",
+          "width": 16,
+          "height": 16,
+          "format": "webp"
+        }
+      ],
+      "meshNames": [
+        "sculpture",
+        "chakra",
+        "shankha",
+        "gada",
+        "lotus"
+      ],
+      "errors": [],
+      "warnings": [],
+      "manualReviewRequired": [
+        "iconographic accuracy and peaceful expression",
+        "front, back and both side views",
+        "upright Y axis and +Z forward",
+        "UV seams and texel density",
+        "unnecessary internal geometry and any background or ground mesh",
+        "separate named sacred accessories",
+        "normal/ORM texture contents and physically plausible material response"
+      ]
+    },
+    "mobile": {
+      "technicalPassed": true,
+      "lod": "mobile",
+      "triangles": 13446,
+      "bytes": 1594204,
+      "bounds": {
+        "min": [
+          -0.23672484040279862,
+          0,
+          -0.17207861568041016
+        ],
+        "max": [
+          0.23673881935051438,
+          1,
+          0.17207861568041016
+        ]
+      },
+      "textures": [
+        {
+          "name": "Painted_surface_AO_roughness_metallic",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        },
+        {
+          "name": "Peach_gold_red_yellow_painted_basecolor",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        },
+        {
+          "name": "Normal",
+          "width": 16,
+          "height": 16,
+          "format": "webp"
+        }
+      ],
+      "meshNames": [
+        "sculpture",
+        "chakra",
+        "shankha",
+        "gada",
+        "lotus"
+      ],
+      "errors": [],
+      "warnings": [],
+      "manualReviewRequired": [
+        "iconographic accuracy and peaceful expression",
+        "front, back and both side views",
+        "upright Y axis and +Z forward",
+        "UV seams and texel density",
+        "unnecessary internal geometry and any background or ground mesh",
+        "separate named sacred accessories",
+        "normal/ORM texture contents and physically plausible material response"
+      ]
+    }
+  },
+  "lakshmi": {
+    "desktop": {
+      "technicalPassed": true,
+      "lod": "desktop",
+      "triangles": 31648,
+      "bytes": 2317652,
+      "bounds": {
+        "min": [
+          -0.2886238440648366,
+          0,
+          -0.2563859981078524
+        ],
+        "max": [
+          0.2886238440648366,
+          1,
+          0.2563859981078524
+        ]
+      },
+      "textures": [
+        {
+          "name": "Painted_surface_AO_roughness_metallic",
+          "width": 2048,
+          "height": 2048,
+          "format": "webp"
+        },
+        {
+          "name": "Peach_gold_red_yellow_painted_basecolor",
+          "width": 2048,
+          "height": 2048,
+          "format": "webp"
+        },
+        {
+          "name": "Normal",
+          "width": 16,
+          "height": 16,
+          "format": "webp"
+        }
+      ],
+      "meshNames": [
+        "sculpture",
+        "lotus_left",
+        "lotus_right",
+        "wealth_vessel"
+      ],
+      "errors": [],
+      "warnings": [],
+      "manualReviewRequired": [
+        "iconographic accuracy and peaceful expression",
+        "front, back and both side views",
+        "upright Y axis and +Z forward",
+        "UV seams and texel density",
+        "unnecessary internal geometry and any background or ground mesh",
+        "separate named sacred accessories",
+        "normal/ORM texture contents and physically plausible material response"
+      ]
+    },
+    "mobile": {
+      "technicalPassed": true,
+      "lod": "mobile",
+      "triangles": 14298,
+      "bytes": 1615840,
+      "bounds": {
+        "min": [
+          -0.2912728039753178,
+          0,
+          -0.25876644184698017
+        ],
+        "max": [
+          0.2912728039753178,
+          1,
+          0.25876644184698017
+        ]
+      },
+      "textures": [
+        {
+          "name": "Painted_surface_AO_roughness_metallic",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        },
+        {
+          "name": "Peach_gold_red_yellow_painted_basecolor",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        },
+        {
+          "name": "Normal",
+          "width": 16,
+          "height": 16,
+          "format": "webp"
+        }
+      ],
+      "meshNames": [
+        "sculpture",
+        "lotus_left",
+        "lotus_right",
+        "wealth_vessel"
+      ],
+      "errors": [],
+      "warnings": [],
+      "manualReviewRequired": [
+        "iconographic accuracy and peaceful expression",
+        "front, back and both side views",
+        "upright Y axis and +Z forward",
+        "UV seams and texel density",
+        "unnecessary internal geometry and any background or ground mesh",
+        "separate named sacred accessories",
+        "normal/ORM texture contents and physically plausible material response"
+      ]
+    }
+  },
+  "durga": {
+    "desktop": {
+      "technicalPassed": true,
+      "lod": "desktop",
+      "triangles": 31462,
+      "bytes": 2485328,
+      "bounds": {
+        "min": [
+          -0.38704504668099254,
+          0,
+          -0.25208198304518054
+        ],
+        "max": [
+          0.38705347465565476,
+          1,
+          0.25210297107696533
+        ]
+      },
+      "textures": [
+        {
+          "name": "Painted_surface_AO_roughness_metallic",
+          "width": 2048,
+          "height": 2048,
+          "format": "webp"
+        },
+        {
+          "name": "Peach_gold_red_yellow_painted_basecolor",
+          "width": 2048,
+          "height": 2048,
+          "format": "webp"
+        },
+        {
+          "name": "Normal",
+          "width": 16,
+          "height": 16,
+          "format": "webp"
+        }
+      ],
+      "meshNames": [
+        "sculpture",
+        "trident",
+        "chakra",
+        "sword",
+        "conch",
+        "lotus",
+        "bow",
+        "arrow",
+        "lion"
+      ],
+      "errors": [],
+      "warnings": [],
+      "manualReviewRequired": [
+        "iconographic accuracy and peaceful expression",
+        "front, back and both side views",
+        "upright Y axis and +Z forward",
+        "UV seams and texel density",
+        "unnecessary internal geometry and any background or ground mesh",
+        "separate named sacred accessories",
+        "normal/ORM texture contents and physically plausible material response"
+      ]
+    },
+    "mobile": {
+      "technicalPassed": true,
+      "lod": "mobile",
+      "triangles": 11590,
+      "bytes": 1787988,
+      "bounds": {
+        "min": [
+          -0.3890062531346956,
+          0,
+          -0.2531438698340603
+        ],
+        "max": [
+          0.3889989393301636,
+          1,
+          0.2531388688558197
+        ]
+      },
+      "textures": [
+        {
+          "name": "Painted_surface_AO_roughness_metallic",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        },
+        {
+          "name": "Peach_gold_red_yellow_painted_basecolor",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        },
+        {
+          "name": "Normal",
+          "width": 16,
+          "height": 16,
+          "format": "webp"
+        }
+      ],
+      "meshNames": [
+        "sculpture",
+        "trident",
+        "chakra",
+        "sword",
+        "conch",
+        "lotus",
+        "bow",
+        "arrow",
+        "lion"
+      ],
+      "errors": [],
+      "warnings": [],
+      "manualReviewRequired": [
+        "iconographic accuracy and peaceful expression",
+        "front, back and both side views",
+        "upright Y axis and +Z forward",
+        "UV seams and texel density",
+        "unnecessary internal geometry and any background or ground mesh",
+        "separate named sacred accessories",
+        "normal/ORM texture contents and physically plausible material response"
+      ]
+    }
+  },
+  "hanuman": {
+    "desktop": {
+      "technicalPassed": true,
+      "lod": "desktop",
+      "triangles": 29998,
+      "bytes": 1956452,
+      "bounds": {
+        "min": [
+          -0.24178289132358777,
+          0,
+          -0.17409283730582598
+        ],
+        "max": [
+          0.24178289132358777,
+          1,
+          0.17409283730582598
+        ]
+      },
+      "textures": [
+        {
+          "name": "Painted_surface_AO_roughness_metallic",
+          "width": 2048,
+          "height": 2048,
+          "format": "webp"
+        },
+        {
+          "name": "Peach_gold_red_yellow_painted_basecolor",
+          "width": 2048,
+          "height": 2048,
+          "format": "webp"
+        },
+        {
+          "name": "Normal",
+          "width": 16,
+          "height": 16,
+          "format": "webp"
+        }
+      ],
+      "meshNames": [
+        "sculpture",
+        "gada"
+      ],
+      "errors": [],
+      "warnings": [],
+      "manualReviewRequired": [
+        "iconographic accuracy and peaceful expression",
+        "front, back and both side views",
+        "upright Y axis and +Z forward",
+        "UV seams and texel density",
+        "unnecessary internal geometry and any background or ground mesh",
+        "separate named sacred accessories",
+        "normal/ORM texture contents and physically plausible material response"
+      ]
+    },
+    "mobile": {
+      "technicalPassed": true,
+      "lod": "mobile",
+      "triangles": 10172,
+      "bytes": 1504532,
+      "bounds": {
+        "min": [
+          -0.23258196610375215,
+          0,
+          -0.17207861568041016
+        ],
+        "max": [
+          0.2325709130215315,
+          1,
+          0.17207861568041016
+        ]
+      },
+      "textures": [
+        {
+          "name": "Painted_surface_AO_roughness_metallic",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        },
+        {
+          "name": "Peach_gold_red_yellow_painted_basecolor",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        },
+        {
+          "name": "Normal",
+          "width": 16,
+          "height": 16,
+          "format": "webp"
+        }
+      ],
+      "meshNames": [
+        "sculpture",
+        "gada"
+      ],
+      "errors": [],
+      "warnings": [],
+      "manualReviewRequired": [
+        "iconographic accuracy and peaceful expression",
+        "front, back and both side views",
+        "upright Y axis and +Z forward",
+        "UV seams and texel density",
+        "unnecessary internal geometry and any background or ground mesh",
+        "separate named sacred accessories",
+        "normal/ORM texture contents and physically plausible material response"
+      ]
+    }
+  },
+  "krishna": {
+    "desktop": {
+      "technicalPassed": true,
+      "lod": "desktop",
+      "triangles": 29996,
+      "bytes": 2024212,
+      "bounds": {
+        "min": [
+          -0.22820269232554152,
+          0,
+          -0.16429844744478259
+        ],
+        "max": [
+          0.22820269232554152,
+          1,
+          0.16429844744478259
+        ]
+      },
+      "textures": [
+        {
+          "name": "Painted_surface_AO_roughness_metallic",
+          "width": 2048,
+          "height": 2048,
+          "format": "webp"
+        },
+        {
+          "name": "Peach_gold_red_yellow_painted_basecolor",
+          "width": 2048,
+          "height": 2048,
+          "format": "webp"
+        },
+        {
+          "name": "Normal",
+          "width": 16,
+          "height": 16,
+          "format": "webp"
+        }
+      ],
+      "meshNames": [
+        "sculpture",
+        "bansuri",
+        "peacock_feather"
+      ],
+      "errors": [],
+      "warnings": [],
+      "manualReviewRequired": [
+        "iconographic accuracy and peaceful expression",
+        "front, back and both side views",
+        "upright Y axis and +Z forward",
+        "UV seams and texel density",
+        "unnecessary internal geometry and any background or ground mesh",
+        "separate named sacred accessories",
+        "normal/ORM texture contents and physically plausible material response"
+      ]
+    },
+    "mobile": {
+      "technicalPassed": true,
+      "lod": "mobile",
+      "triangles": 10900,
+      "bytes": 1415240,
+      "bounds": {
+        "min": [
+          -0.21974269342030475,
+          0,
+          -0.16199505482779478
+        ],
+        "max": [
+          0.21974269342030475,
+          1.0000000000000002,
+          0.16199505482779478
+        ]
+      },
+      "textures": [
+        {
+          "name": "Painted_surface_AO_roughness_metallic",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        },
+        {
+          "name": "Peach_gold_red_yellow_painted_basecolor",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        },
+        {
+          "name": "Normal",
+          "width": 16,
+          "height": 16,
+          "format": "webp"
+        }
+      ],
+      "meshNames": [
+        "sculpture",
+        "bansuri",
+        "peacock_feather"
+      ],
+      "errors": [],
+      "warnings": [],
+      "manualReviewRequired": [
+        "iconographic accuracy and peaceful expression",
+        "front, back and both side views",
+        "upright Y axis and +Z forward",
+        "UV seams and texel density",
+        "unnecessary internal geometry and any background or ground mesh",
+        "separate named sacred accessories",
+        "normal/ORM texture contents and physically plausible material response"
+      ]
+    }
+  },
+  "ram": {
+    "desktop": {
+      "technicalPassed": true,
+      "lod": "desktop",
+      "triangles": 29996,
+      "bytes": 2034848,
+      "bounds": {
+        "min": [
+          -0.24178289132358777,
+          0,
+          -0.17409283730582598
+        ],
+        "max": [
+          0.24178289132358777,
+          1,
+          0.17409283730582598
+        ]
+      },
+      "textures": [
+        {
+          "name": "Painted_surface_AO_roughness_metallic",
+          "width": 2048,
+          "height": 2048,
+          "format": "webp"
+        },
+        {
+          "name": "Peach_gold_red_yellow_painted_basecolor",
+          "width": 2048,
+          "height": 2048,
+          "format": "webp"
+        },
+        {
+          "name": "Normal",
+          "width": 16,
+          "height": 16,
+          "format": "webp"
+        }
+      ],
+      "meshNames": [
+        "sculpture",
+        "bow",
+        "bow_string",
+        "arrow",
+        "quiver"
+      ],
+      "errors": [],
+      "warnings": [],
+      "manualReviewRequired": [
+        "iconographic accuracy and peaceful expression",
+        "front, back and both side views",
+        "upright Y axis and +Z forward",
+        "UV seams and texel density",
+        "unnecessary internal geometry and any background or ground mesh",
+        "separate named sacred accessories",
+        "normal/ORM texture contents and physically plausible material response"
+      ]
+    },
+    "mobile": {
+      "technicalPassed": true,
+      "lod": "mobile",
+      "triangles": 10452,
+      "bytes": 1494520,
+      "bounds": {
+        "min": [
+          -0.23238319040498062,
+          0,
+          -0.17207861568041016
+        ],
+        "max": [
+          0.23238319040498062,
+          1,
+          0.17207861568041016
+        ]
+      },
+      "textures": [
+        {
+          "name": "Painted_surface_AO_roughness_metallic",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        },
+        {
+          "name": "Peach_gold_red_yellow_painted_basecolor",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        },
+        {
+          "name": "Normal",
+          "width": 16,
+          "height": 16,
+          "format": "webp"
+        }
+      ],
+      "meshNames": [
+        "sculpture",
+        "bow",
+        "bow_string",
+        "arrow",
+        "quiver"
+      ],
+      "errors": [],
+      "warnings": [],
+      "manualReviewRequired": [
+        "iconographic accuracy and peaceful expression",
+        "front, back and both side views",
+        "upright Y axis and +Z forward",
+        "UV seams and texel density",
+        "unnecessary internal geometry and any background or ground mesh",
+        "separate named sacred accessories",
+        "normal/ORM texture contents and physically plausible material response"
+      ]
+    }
+  },
+  "ganesh": {
+    "desktop": {
+      "technicalPassed": true,
+      "lod": "desktop",
+      "triangles": 29996,
+      "bytes": 2395596,
+      "bounds": {
+        "min": [
+          -0.2923978218612598,
+          0,
+          -0.23004662617165625
+        ],
+        "max": [
+          0.2923978218612598,
+          0.9999999403953552,
+          0.2305692098947245
+        ]
+      },
+      "textures": [
+        {
+          "name": "Painted_surface_AO_roughness_metallic",
+          "width": 2048,
+          "height": 2048,
+          "format": "webp"
+        },
+        {
+          "name": "Peach_gold_red_yellow_painted_basecolor",
+          "width": 2048,
+          "height": 2048,
+          "format": "webp"
+        },
+        {
+          "name": "Stone_micrograin_normal",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        }
+      ],
+      "meshNames": [
+        "Integral_carved_stone_Ganesha"
+      ],
+      "errors": [],
+      "warnings": [],
+      "manualReviewRequired": [
+        "iconographic accuracy and peaceful expression",
+        "front, back and both side views",
+        "upright Y axis and +Z forward",
+        "UV seams and texel density",
+        "unnecessary internal geometry and any background or ground mesh",
+        "separate named sacred accessories",
+        "normal/ORM texture contents and physically plausible material response"
+      ]
+    },
+    "mobile": {
+      "technicalPassed": true,
+      "lod": "mobile",
+      "triangles": 10000,
+      "bytes": 1755212,
+      "bounds": {
+        "min": [
+          -0.29176220948228204,
+          0.0002652726834639907,
+          -0.22979023827833056
+        ],
+        "max": [
+          0.2924368744564947,
+          0.9982035160064697,
+          0.2306068815163982
+        ]
+      },
+      "textures": [
+        {
+          "name": "Painted_surface_AO_roughness_metallic",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        },
+        {
+          "name": "Peach_gold_red_yellow_painted_basecolor",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        },
+        {
+          "name": "Stone_micrograin_normal",
+          "width": 1024,
+          "height": 1024,
+          "format": "webp"
+        }
+      ],
+      "meshNames": [
+        "Integral_carved_stone_Ganesha"
+      ],
+      "errors": [],
+      "warnings": [],
+      "manualReviewRequired": [
+        "iconographic accuracy and peaceful expression",
+        "front, back and both side views",
+        "upright Y axis and +Z forward",
+        "UV seams and texel density",
+        "unnecessary internal geometry and any background or ground mesh",
+        "separate named sacred accessories",
+        "normal/ORM texture contents and physically plausible material response"
+      ]
+    }
+  }
+}

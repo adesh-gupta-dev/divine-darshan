@@ -1,0 +1,41 @@
+{
+  "deity": "ram",
+  "source": "scripts/sculpt-deities.mjs",
+  "license": "Project-owned geometry; generated surface artwork",
+  "reviewedBy": "Codex: front, back, both sides and both LODs",
+  "iconographyApproved": true,
+  "views": [
+    "front",
+    "back",
+    "left",
+    "right"
+  ],
+  "noInternalOrBackgroundGeometry": true,
+  "accessoriesSeparated": true,
+  "materialsAndUVApproved": true,
+  "forehead": [
+    0,
+    0.8518951921844378,
+    0.0516430561951563
+  ],
+  "mobileForehead": [
+    0,
+    0.8518951921844378,
+    0.05135673103288185
+  ],
+  "requiredAccessories": [
+    "bow",
+    "bow_string",
+    "arrow",
+    "quiver"
+  ],
+  "variant": {
+    "id": "painted-parametric-ram",
+    "accessoryMode": "separate",
+    "iconography": "Standing two-armed Rama, serene dignified human proportions, traditional crown, dhoti, sacred thread and temple jewellery. Hold a curved bow in the left hand and a single arrow in the right, with a quiver behind the shoulder. Detailed back and bow string. No flute, extra arms, monkey face or aggressive combat pose.",
+    "limitations": "Custom parametric sculpture with generated surface artwork. Localized texture projection and simplified anatomy remain; this is not a photogrammetric scan or a hand-sculpted master."
+  },
+  "topology": "Boolean-unioned components remove internal intersections within each named mesh; sacred accessories remain separate.",
+  "textures": "Projected reference-style paint, baked geometry AO, normal and packed roughness/metallic maps.",
+  "paintingPrompt": "assets/murtis/ram-painting-prompt.txt"
+}

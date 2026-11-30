@@ -1,0 +1,16 @@
+'use client';
+import dynamic from 'next/dynamic';
+import Image from 'next/image';
+import {useCallback,useEffect,useRef,useState} from 'react';
+import type {DeityId} from '@/features/deities/domain/deities';
+import type {Locale} from '@/content/site-content';
+
+const Darshan=dynamic(()=>import('@/features/darshan/components/darshan-experience'),{ssr:false,loading:()=> <div className="experience-loading" role="status">Preparing the 3D temple…</div>});
+export function ExperienceHost({id,name,locale='en'}:{id:DeityId;name:string;locale?:Locale}){
+ const [open,setOpen]=useState(false),live=useRef<HTMLElement>(null),entry=useRef<HTMLButtonElement>(null),hi=locale==='hi';
+ const focusEntry=useCallback(()=>entry.current?.focus({preventScroll:true}),[]);
+ useEffect(()=>{if(new URLSearchParams(location.search).get('enter')==='1')setOpen(true);},[]);
+ useEffect(()=>{if(!open)return;document.body.classList.add('experience-active');const changed:{element:HTMLElement;inert:boolean}[]=[];let node=live.current;while(node&&node!==document.body){for(const sibling of node.parentElement?.children??[]){if(sibling!==node&&sibling instanceof HTMLElement){changed.push({element:sibling,inert:sibling.inert});sibling.inert=true;}}node=node.parentElement;}live.current?.focus({preventScroll:true});const trap=(event:KeyboardEvent)=>{if(event.key!=='Tab'||!live.current)return;const items=Array.from(live.current.querySelectorAll<HTMLElement>('a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),[tabindex="0"]')).filter(el=>el.getClientRects().length>0),first=items[0],last=items.at(-1);if(!first){event.preventDefault();return;}if(event.shiftKey&&(document.activeElement===first||document.activeElement===live.current)){event.preventDefault();last?.focus();}else if(!event.shiftKey&&(document.activeElement===last||document.activeElement===live.current)){event.preventDefault();first.focus();}};document.addEventListener('keydown',trap);return()=>{document.body.classList.remove('experience-active');for(const {element,inert} of changed)element.inert=inert;document.removeEventListener('keydown',trap);requestAnimationFrame(focusEntry);};},[open,focusEntry]);
+ if(open)return <section ref={live} tabIndex={-1} role="dialog" aria-modal="true" className="experience-live" aria-label={hi?'इंटरैक्टिव मंदिर':'Interactive temple'}><Darshan initialDeity={id} embedded locale={locale} onExit={()=>setOpen(false)}/></section>;
+ return <section className="experience-preview" aria-label={hi?'मंदिर पूर्वावलोकन':'Temple preview'}><Image src={`/previews/${id}.webp`} alt={hi?`Divine Darshan में ${name} के 3D मंदिर का पूर्वावलोकन`:`Preview of the rendered ${name} temple in Divine Darshan`} fill priority fetchPriority="high" sizes="100vw"/><div className="preview-shade"/><div className="preview-copy"><p className="eyebrow">{hi?'शांत स्मरण का एक क्षण':'A MOMENT OF QUIET REMEMBRANCE'}</p><h2>{name}</h2><p>{hi?'मंदिर में प्रवेश करने पर ही 3D दृश्य लोड होता है। नीचे पूजा की जानकारी बिना WebGL के भी पढ़ सकते हैं।':'Enter when you are ready. The 3D scene loads on request; the guidance below remains available without WebGL.'}</p><button ref={entry} className="btn btn-primary" onClick={()=>setOpen(true)}>{hi?'3D मंदिर में प्रवेश करें':'Enter 3D temple'}</button></div></section>;
+}

@@ -1,0 +1,21 @@
+{
+  "deity": "ganesh",
+  "variant": {
+    "id": "javanese-scan-reference-colours",
+    "accessoryMode": "integral",
+    "iconography": "Historic Javanese seated four-armed Ganesh scan. The original integral rosary, axe, tusk and sweet bowl remain.",
+    "limitations": "Reference-inspired painted colors only. The pose, headdress and carved accessories differ from the user's photo; there is no lotus, abhaya palm or mouse. View projection may show localized stretching around deeply carved areas."
+  },
+  "source": "https://commons.wikimedia.org/wiki/File:Ganesha,_10th_-_11th_C_CE_-_3D_model_by_Minneapolis_Institute_of_Art_-_Sketchfab.stl",
+  "license": "CC0-1.0 geometry; generated reference-inspired texture artwork",
+  "reviewedBy": "Codex: four rendered views and both LODs; reference-color application requested by user",
+  "iconographyApproved": true,
+  "views": ["front", "back", "left", "right"],
+  "noInternalOrBackgroundGeometry": true,
+  "accessoriesSeparated": false,
+  "materialsAndUVApproved": true,
+  "forehead": [0, 0.78, 0.1273],
+  "referenceImageCopiedExactly": false,
+  "textureMethod": "Built-in image_gen painted the fixed clay view sheet using the user's photograph as a color reference; scripts/paint-ganesh-scan.mjs bakes the four views into the existing mesh UVs.",
+  "prompt": "assets/murtis/ganesh-painting-prompt.txt"
+}

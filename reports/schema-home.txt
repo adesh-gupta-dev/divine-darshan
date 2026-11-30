@@ -1,0 +1,17 @@
+Schema.org
+DocumentationSchemasValidateAbout
+	
+public
+Run new test
+language_japanese_kana
+info
+1
+<!doctype html><html><head><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://darshan.adeshgupta.site/#website","url":"https://darshan.adeshgupta.site/","name":"Divine Darshan","inLanguage":["en","hi"]},{"@type":"WebApplication","@id":"https://darshan.adeshgupta.site/#application","url":"https://darshan.adeshgupta.site/","name":"Divine Darshan","applicationCategory":"LifestyleApplication","operatingSystem":"Web browser with optional WebGL 2","description":"An educational devotional web application with eight virtual Hindu shrines and accessible pooja guidance.","isAccessibleForFree":true}]}</script></head><body></body></html>
+Detected
+0 ERRORS0 WARNINGS2 ITEMS
+WebSite
+0 ERRORS0 WARNINGS1 ITEM
+WebApplication
+0 ERRORS0 WARNINGS1 ITEM
+play_arrow
+VALIDATE

@@ -1,0 +1,41 @@
+{
+  "deity": "vishnu",
+  "source": "scripts/sculpt-deities.mjs",
+  "license": "Project-owned geometry; generated surface artwork",
+  "reviewedBy": "Codex: front, back, both sides and both LODs",
+  "iconographyApproved": true,
+  "views": [
+    "front",
+    "back",
+    "left",
+    "right"
+  ],
+  "noInternalOrBackgroundGeometry": true,
+  "accessoriesSeparated": true,
+  "materialsAndUVApproved": true,
+  "forehead": [
+    0,
+    0.8518951921844378,
+    0.0516430561951563
+  ],
+  "mobileForehead": [
+    0,
+    0.8518951921844378,
+    0.05171797457238403
+  ],
+  "requiredAccessories": [
+    "chakra",
+    "shankha",
+    "gada",
+    "lotus"
+  ],
+  "variant": {
+    "id": "painted-parametric-vishnu",
+    "accessoryMode": "separate",
+    "iconography": "Standing, crowned, four-armed Vishnu with serene human proportions. Upper right holds Sudarshana chakra, upper left shankha; lower hands hold gada and lotus. Include traditional draped garments, sacred thread and jewellery. Four anatomically coherent arms, not eight, and no flute or bow.",
+    "limitations": "Custom parametric sculpture with generated surface artwork. Localized texture projection and simplified anatomy remain; this is not a photogrammetric scan or a hand-sculpted master."
+  },
+  "topology": "Boolean-unioned components remove internal intersections within each named mesh; sacred accessories remain separate.",
+  "textures": "Projected reference-style paint, baked geometry AO, normal and packed roughness/metallic maps.",
+  "paintingPrompt": "assets/murtis/vishnu-painting-prompt.txt"
+}

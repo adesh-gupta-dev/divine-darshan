@@ -1,0 +1,38 @@
+{
+  "deity": "hanuman",
+  "source": "scripts/sculpt-deities.mjs",
+  "license": "Project-owned geometry; generated surface artwork",
+  "reviewedBy": "Codex: front, back, both sides and both LODs",
+  "iconographyApproved": true,
+  "views": [
+    "front",
+    "back",
+    "left",
+    "right"
+  ],
+  "noInternalOrBackgroundGeometry": true,
+  "accessoriesSeparated": true,
+  "materialsAndUVApproved": true,
+  "forehead": [
+    0,
+    0.8518951921844378,
+    0.051657094940781856
+  ],
+  "mobileForehead": [
+    0,
+    0.8518951921844378,
+    0.05070294709701206
+  ],
+  "requiredAccessories": [
+    "gada"
+  ],
+  "variant": {
+    "id": "painted-parametric-hanuman",
+    "accessoryMode": "separate",
+    "iconography": "Standing two-armed Hanuman, realistic anthropomorphic vanara with a recognisable monkey muzzle and long curved tail, respectful peaceful expression. A traditional gada in one hand and a blessing gesture in the other. Crown, sacred thread, dhoti, armlets and jewellery. Neither a cartoon monkey nor a human face with an attached snout.",
+    "limitations": "Custom parametric sculpture with generated surface artwork. Localized texture projection and simplified anatomy remain; this is not a photogrammetric scan or a hand-sculpted master."
+  },
+  "topology": "Boolean-unioned components remove internal intersections within each named mesh; sacred accessories remain separate.",
+  "textures": "Projected reference-style paint, baked geometry AO, normal and packed roughness/metallic maps.",
+  "paintingPrompt": "assets/murtis/hanuman-painting-prompt.txt"
+}

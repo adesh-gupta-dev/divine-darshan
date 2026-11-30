@@ -1,0 +1,40 @@
+{
+  "deity": "lakshmi",
+  "source": "scripts/sculpt-deities.mjs",
+  "license": "Project-owned geometry; generated surface artwork",
+  "reviewedBy": "Codex: front, back, both sides and both LODs",
+  "iconographyApproved": true,
+  "views": [
+    "front",
+    "back",
+    "left",
+    "right"
+  ],
+  "noInternalOrBackgroundGeometry": true,
+  "accessoriesSeparated": true,
+  "materialsAndUVApproved": true,
+  "forehead": [
+    0,
+    0.8291175192483888,
+    0.05931448736041933
+  ],
+  "mobileForehead": [
+    0,
+    0.8291175192483888,
+    0.059725943549166716
+  ],
+  "requiredAccessories": [
+    "lotus_left",
+    "lotus_right",
+    "wealth_vessel"
+  ],
+  "variant": {
+    "id": "painted-parametric-lakshmi",
+    "accessoryMode": "separate",
+    "iconography": "Four-armed Lakshmi seated gracefully on a lotus. Upper hands hold lotuses; lower right gives varada mudra and lower left supports a wealth vessel. Peaceful feminine face, traditional sari, crown and temple jewellery. Realistic hands and carved fabric folds, no weapons or masculine facial hair.",
+    "limitations": "Custom parametric sculpture with generated surface artwork. Localized texture projection and simplified anatomy remain; this is not a photogrammetric scan or a hand-sculpted master."
+  },
+  "topology": "Boolean-unioned components remove internal intersections within each named mesh; sacred accessories remain separate.",
+  "textures": "Projected reference-style paint, baked geometry AO, normal and packed roughness/metallic maps.",
+  "paintingPrompt": "assets/murtis/lakshmi-painting-prompt.txt"
+}

@@ -1,0 +1,76 @@
+Schema.org
+DocumentationSchemasValidateAbout
+	
+public
+Run new test
+language_japanese_kana
+info
+1
+<!doctype html><html><head><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://darshan.adeshgupta.site/"},{"@type":"ListItem","position":2,"name":"Shrines","item":"https://darshan.adeshgupta.site/temple"},{"@type":"ListItem","position":3,"name":"Bhagwan Shiva","item":"https://darshan.adeshgupta.site/temple/shiva"}]}</script></head><body></body></html>
+BreadcrumbList
+All (1)arrow_drop_down
+BreadcrumbList
+0 ERRORS
+0 WARNINGS
+expand_less
+@type	
+BreadcrumbList
+
+itemListElement	
+
+@type	
+ListItem
+
+position	
+1
+
+name	
+Home
+
+item	
+
+@type	
+Thing
+
+@id	
+https://darshan.adeshgupta.site/
+
+itemListElement	
+
+@type	
+ListItem
+
+position	
+2
+
+name	
+Shrines
+
+item	
+
+@type	
+Thing
+
+@id	
+https://darshan.adeshgupta.site/temple
+
+itemListElement	
+
+@type	
+ListItem
+
+position	
+3
+
+name	
+Bhagwan Shiva
+
+item	
+
+@type	
+Thing
+
+@id	
+https://darshan.adeshgupta.site/temple/shiva
+play_arrow
+VALIDATE

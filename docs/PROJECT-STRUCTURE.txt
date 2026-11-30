@@ -1,0 +1,519 @@
+divine-darshan/
+|-- assets/
+|   |-- murtis/
+|   |   |-- candidates/
+|   |   |   |-- durga-painted/
+|   |   |   |   |-- desktop.candidate.glb
+|   |   |   |   |-- mobile.candidate.glb
+|   |   |   |   |-- report.json
+|   |   |   |   `-- review.json
+|   |   |   |-- ganesh-mia/
+|   |   |   |   |-- desktop.candidate.glb
+|   |   |   |   |-- mobile.candidate.glb
+|   |   |   |   |-- report.json
+|   |   |   |   `-- review.json
+|   |   |   |-- ganesh-painted/
+|   |   |   |   |-- desktop.candidate.glb
+|   |   |   |   |-- mobile.candidate.glb
+|   |   |   |   |-- report.json
+|   |   |   |   `-- review.json
+|   |   |   |-- hanuman-painted/
+|   |   |   |   |-- desktop.candidate.glb
+|   |   |   |   |-- mobile.candidate.glb
+|   |   |   |   |-- report.json
+|   |   |   |   `-- review.json
+|   |   |   |-- krishna-painted/
+|   |   |   |   |-- desktop.candidate.glb
+|   |   |   |   |-- mobile.candidate.glb
+|   |   |   |   |-- report.json
+|   |   |   |   `-- review.json
+|   |   |   |-- lakshmi-painted/
+|   |   |   |   |-- desktop.candidate.glb
+|   |   |   |   |-- mobile.candidate.glb
+|   |   |   |   |-- report.json
+|   |   |   |   `-- review.json
+|   |   |   |-- ram-painted/
+|   |   |   |   |-- desktop.candidate.glb
+|   |   |   |   |-- mobile.candidate.glb
+|   |   |   |   |-- report.json
+|   |   |   |   `-- review.json
+|   |   |   `-- vishnu-painted/
+|   |   |       |-- desktop.candidate.glb
+|   |   |       |-- mobile.candidate.glb
+|   |   |       |-- report.json
+|   |   |       `-- review.json
+|   |   |-- sources/
+|   |   |   |-- durga-painted/
+|   |   |   |   |-- clay-views.png
+|   |   |   |   |-- durga-painted-source.glb
+|   |   |   |   |-- painted-views.png
+|   |   |   |   `-- painting.json
+|   |   |   |-- ganesh-painted/
+|   |   |   |   |-- clay-views.png
+|   |   |   |   |-- ganesh-painted-source.glb
+|   |   |   |   |-- painted-views.png
+|   |   |   |   `-- painting.json
+|   |   |   |-- hanuman-painted/
+|   |   |   |   |-- clay-views.png
+|   |   |   |   |-- hanuman-painted-source.glb
+|   |   |   |   |-- painted-views.png
+|   |   |   |   `-- painting.json
+|   |   |   |-- krishna-painted/
+|   |   |   |   |-- clay-views.png
+|   |   |   |   |-- krishna-painted-source.glb
+|   |   |   |   |-- painted-views.png
+|   |   |   |   `-- painting.json
+|   |   |   |-- lakshmi-painted/
+|   |   |   |   |-- clay-views.png
+|   |   |   |   |-- lakshmi-painted-source.glb
+|   |   |   |   |-- painted-views.png
+|   |   |   |   `-- painting.json
+|   |   |   |-- ram-painted/
+|   |   |   |   |-- clay-views.png
+|   |   |   |   |-- painted-views.png
+|   |   |   |   |-- painting.json
+|   |   |   |   `-- ram-painted-source.glb
+|   |   |   |-- vishnu-painted/
+|   |   |   |   |-- clay-views.png
+|   |   |   |   |-- painted-views.png
+|   |   |   |   |-- painting.json
+|   |   |   |   `-- vishnu-painted-source.glb
+|   |   |   |-- durga-sculpt.glb
+|   |   |   |-- durga-sculpt.json
+|   |   |   |-- ganesh-mia-provenance.json
+|   |   |   |-- ganesh-mia-source.stl
+|   |   |   |-- ganesh-mia-stone-source.glb
+|   |   |   |-- hanuman-sculpt.glb
+|   |   |   |-- hanuman-sculpt.json
+|   |   |   |-- krishna-sculpt.glb
+|   |   |   |-- krishna-sculpt.json
+|   |   |   |-- lakshmi-sculpt.glb
+|   |   |   |-- lakshmi-sculpt.json
+|   |   |   |-- ram-sculpt.glb
+|   |   |   |-- ram-sculpt.json
+|   |   |   |-- vishnu-sculpt.glb
+|   |   |   `-- vishnu-sculpt.json
+|   |   |-- briefs.json
+|   |   |-- durga-painted-asset.json
+|   |   |-- durga-painting-prompt.txt
+|   |   |-- ganesh-painted-asset.json
+|   |   |-- ganesh-painting-prompt.txt
+|   |   |-- ganesh-reference.json
+|   |   |-- hanuman-painted-asset.json
+|   |   |-- hanuman-painting-prompt.txt
+|   |   |-- krishna-painted-asset.json
+|   |   |-- krishna-painting-prompt.txt
+|   |   |-- lakshmi-painted-asset.json
+|   |   |-- lakshmi-painting-prompt.txt
+|   |   |-- painted-report.json
+|   |   |-- ram-painted-asset.json
+|   |   |-- ram-painting-prompt.txt
+|   |   |-- README.md
+|   |   |-- vishnu-painted-asset.json
+|   |   `-- vishnu-painting-prompt.txt
+|   `-- rituals/
+|       |-- jaladhari-brass-source.png
+|       |-- jaladhari-painting-prompt.txt
+|       `-- README.md
+|-- docs/
+|   |-- ARCHITECTURE.md
+|   |-- CHANGED-FILES.md
+|   |-- FULL-FILE-STRUCTURE.txt
+|   |-- IMPLEMENTATION.md
+|   |-- MIGRATION-MAP.json
+|   |-- MIGRATION-MAP.md
+|   |-- PERFORMANCE.md
+|   |-- PRODUCTION.md
+|   |-- PROJECT-STRUCTURE.txt
+|   `-- REFACTOR-VALIDATION.md
+|-- prisma/
+|   |-- retention.sql
+|   `-- schema.prisma
+|-- public/
+|   |-- audio/
+|   |   |-- aarti-cues.json
+|   |   `-- README.md
+|   |-- icons/
+|   |   |-- icon-192.png
+|   |   `-- icon-512.png
+|   |-- models/
+|   |   |-- murtis/
+|   |   |   |-- durga/
+|   |   |   |   |-- desktop.glb
+|   |   |   |   `-- mobile.glb
+|   |   |   |-- ganesh/
+|   |   |   |   |-- desktop.glb
+|   |   |   |   `-- mobile.glb
+|   |   |   |-- hanuman/
+|   |   |   |   |-- desktop.glb
+|   |   |   |   `-- mobile.glb
+|   |   |   |-- krishna/
+|   |   |   |   |-- desktop.glb
+|   |   |   |   `-- mobile.glb
+|   |   |   |-- lakshmi/
+|   |   |   |   |-- desktop.glb
+|   |   |   |   `-- mobile.glb
+|   |   |   |-- ram/
+|   |   |   |   |-- desktop.glb
+|   |   |   |   `-- mobile.glb
+|   |   |   |-- vishnu/
+|   |   |   |   |-- desktop.glb
+|   |   |   |   `-- mobile.glb
+|   |   |   `-- NOTICE.json
+|   |   `-- samagri/
+|   |       |-- aarti-thali.glb
+|   |       |-- bell.glb
+|   |       |-- bilva-plate.glb
+|   |       |-- bilva.glb
+|   |       |-- chandan-bowl.glb
+|   |       |-- chandan.glb
+|   |       |-- diya.glb
+|   |       |-- flower-basket.glb
+|   |       |-- flower.glb
+|   |       |-- kalash.glb
+|   |       |-- modak.glb
+|   |       |-- prasad-plate.glb
+|   |       `-- prasad.glb
+|   |-- og/
+|   |   |-- durga.jpg
+|   |   |-- ganesh.jpg
+|   |   |-- hanuman.jpg
+|   |   |-- home.jpg
+|   |   |-- krishna.jpg
+|   |   |-- lakshmi.jpg
+|   |   |-- ram.jpg
+|   |   |-- shiva.jpg
+|   |   `-- vishnu.jpg
+|   |-- previews/
+|   |   |-- durga-1200.webp
+|   |   |-- durga-320.webp
+|   |   |-- durga-480.webp
+|   |   |-- durga-768.webp
+|   |   |-- durga.webp
+|   |   |-- ganesh-1200.webp
+|   |   |-- ganesh-320.webp
+|   |   |-- ganesh-480.webp
+|   |   |-- ganesh-768.webp
+|   |   |-- ganesh.webp
+|   |   |-- hanuman-1200.webp
+|   |   |-- hanuman-320.webp
+|   |   |-- hanuman-480.webp
+|   |   |-- hanuman-768.webp
+|   |   |-- hanuman.webp
+|   |   |-- krishna-1200.webp
+|   |   |-- krishna-320.webp
+|   |   |-- krishna-480.webp
+|   |   |-- krishna-768.webp
+|   |   |-- krishna.webp
+|   |   |-- lakshmi-1200.webp
+|   |   |-- lakshmi-320.webp
+|   |   |-- lakshmi-480.webp
+|   |   |-- lakshmi-768.webp
+|   |   |-- lakshmi.webp
+|   |   |-- ram-1200.webp
+|   |   |-- ram-320.webp
+|   |   |-- ram-480.webp
+|   |   |-- ram-768.webp
+|   |   |-- ram.webp
+|   |   |-- shiva-1200.webp
+|   |   |-- shiva-320.webp
+|   |   |-- shiva-480.webp
+|   |   |-- shiva-768.webp
+|   |   |-- shiva.webp
+|   |   |-- vishnu-1200.webp
+|   |   |-- vishnu-320.webp
+|   |   |-- vishnu-480.webp
+|   |   |-- vishnu-768.webp
+|   |   `-- vishnu.webp
+|   |-- textures/
+|   |   |-- murtis/
+|   |   |   `-- shiva/
+|   |   |       |-- basecolor.webp
+|   |   |       |-- normal.webp
+|   |   |       `-- roughness.webp
+|   |   `-- rituals/
+|   |       |-- jaladhari-brass.webp
+|   |       `-- jaladhari-relief.webp
+|   `-- temple.svg
+|-- scripts/
+|   |-- assets/
+|   |   |-- build-samagri.mjs
+|   |   |-- check-samagri.mjs
+|   |   |-- prepare-shiva-stone.mjs
+|   |   `-- prepare-site-assets.mjs
+|   |-- audits/
+|   |   |-- architecture.mjs
+|   |   |-- audit-interaction.mjs
+|   |   |-- audit-lighthouse.mjs
+|   |   |-- audit-seo.mjs
+|   |   |-- check-env.mjs
+|   |   |-- database.mjs
+|   |   |-- project-structure.mjs
+|   |   `-- public-contracts.mjs
+|   |-- lib/
+|   |   |-- register-source.mjs
+|   |   `-- source-graph.mjs
+|   `-- models/
+|       |-- murti-pipeline.mjs
+|       |-- paint-ganesh-scan.mjs
+|       |-- paint-murti.mjs
+|       |-- prepare-ganesh-scan.mjs
+|       |-- register-painted-murtis.mjs
+|       `-- sculpt-deities.mjs
+|-- src/
+|   |-- app/
+|   |   |-- (public)/
+|   |   |   |-- _pages/
+|   |   |   |   `-- information-page.tsx
+|   |   |   |-- [information]/
+|   |   |   |   `-- page.tsx
+|   |   |   |-- guides/
+|   |   |   |   |-- [article]/
+|   |   |   |   |   `-- page.tsx
+|   |   |   |   `-- page.tsx
+|   |   |   |-- hi/
+|   |   |   |   |-- [information]/
+|   |   |   |   |   `-- page.tsx
+|   |   |   |   |-- guides/
+|   |   |   |   |   |-- [article]/
+|   |   |   |   |   |   `-- page.tsx
+|   |   |   |   |   `-- page.tsx
+|   |   |   |   |-- temple/
+|   |   |   |   |   |-- [deity]/
+|   |   |   |   |   |   `-- page.tsx
+|   |   |   |   |   `-- page.tsx
+|   |   |   |   `-- page.tsx
+|   |   |   |-- temple/
+|   |   |   |   |-- [deity]/
+|   |   |   |   |   `-- page.tsx
+|   |   |   |   `-- page.tsx
+|   |   |   `-- page.tsx
+|   |   |-- api/
+|   |   |   |-- analytics-frame/
+|   |   |   |   `-- route.ts
+|   |   |   |-- audio/
+|   |   |   |   `-- route.ts
+|   |   |   |-- diagnostics/
+|   |   |   |   `-- route.ts
+|   |   |   |-- feedback/
+|   |   |   |   `-- route.ts
+|   |   |   |-- health/
+|   |   |   |   `-- route.ts
+|   |   |   |-- metrics/
+|   |   |   |   `-- route.ts
+|   |   |   |-- murti-preview/
+|   |   |   |   `-- route.ts
+|   |   |   `-- progress/
+|   |   |       `-- route.ts
+|   |   |-- favicon.ico/
+|   |   |   `-- route.ts
+|   |   |-- model-review/
+|   |   |   `-- page.tsx
+|   |   |-- error.tsx
+|   |   |-- icon.svg
+|   |   |-- layout.tsx
+|   |   |-- manifest.ts
+|   |   |-- not-found.tsx
+|   |   |-- robots.ts
+|   |   `-- sitemap.ts
+|   |-- components/
+|   |   |-- layout/
+|   |   |   `-- site-shell.tsx
+|   |   |-- navigation/
+|   |   |   `-- language-link.tsx
+|   |   `-- ui/
+|   |       `-- button.tsx
+|   |-- config/
+|   |   |-- environment.ts
+|   |   |-- public.ts
+|   |   |-- server.ts
+|   |   `-- validation.ts
+|   |-- content/
+|   |   |-- components/
+|   |   |   |-- about.tsx
+|   |   |   |-- article-page.tsx
+|   |   |   |-- festivals.tsx
+|   |   |   |-- guide-directory.tsx
+|   |   |   |-- help.tsx
+|   |   |   `-- terms.tsx
+|   |   |-- translations/
+|   |   |   `-- experience-copy.json
+|   |   |-- editorial.ts
+|   |   |-- page-titles.ts
+|   |   |-- pooja-guides.ts
+|   |   |-- public-routes.ts
+|   |   `-- site-content.ts
+|   |-- features/
+|   |   |-- audio/
+|   |   |   |-- hooks/
+|   |   |   |   `-- use-devotional-audio.ts
+|   |   |   `-- lib/
+|   |   |       |-- deity-audio-paths.ts
+|   |   |       `-- temple-audio.ts
+|   |   |-- darshan/
+|   |   |   |-- components/
+|   |   |   |   |-- darshan-experience.tsx
+|   |   |   |   |-- darshan-settings.tsx
+|   |   |   |   |-- experience-host.tsx
+|   |   |   |   |-- guided-pooja.tsx
+|   |   |   |   |-- legacy-landing.tsx
+|   |   |   |   |-- scene-fallback.tsx
+|   |   |   |   `-- visitor-tools.tsx
+|   |   |   |-- hooks/
+|   |   |   |   |-- use-experience-preferences.ts
+|   |   |   |   `-- use-guide-progress.ts
+|   |   |   `-- pages/
+|   |   |       |-- daily-darshan.tsx
+|   |   |       |-- home-page.tsx
+|   |   |       `-- shrine-page.tsx
+|   |   |-- deities/
+|   |   |   |-- assets/
+|   |   |   |   `-- murti-manifest.json
+|   |   |   |-- components/
+|   |   |   |   |-- deity-illustration.tsx
+|   |   |   |   |-- deity-model.tsx
+|   |   |   |   |-- murti-model.tsx
+|   |   |   |   |-- murti-review.tsx
+|   |   |   |   |-- shivling.tsx
+|   |   |   |   `-- temple-cards.tsx
+|   |   |   |-- domain/
+|   |   |   |   |-- deities.ts
+|   |   |   |   `-- shiva-layout.ts
+|   |   |   |-- lib/
+|   |   |   |   `-- murti-assets.ts
+|   |   |   `-- pages/
+|   |   |       `-- shrine-directory.tsx
+|   |   |-- feedback/
+|   |   |   |-- components/
+|   |   |   |   `-- feedback-form.tsx
+|   |   |   |-- lib/
+|   |   |   |   `-- validation.ts
+|   |   |   `-- pages/
+|   |   |       `-- contact.tsx
+|   |   |-- interaction/
+|   |   |   |-- components/
+|   |   |   |   |-- physical-access.tsx
+|   |   |   |   `-- physical-controller.tsx
+|   |   |   `-- lib/
+|   |   |       `-- physical-interaction.ts
+|   |   |-- pooja/
+|   |   |   |-- assets/
+|   |   |   |   `-- samagri-manifest.json
+|   |   |   |-- components/
+|   |   |   |   |-- abhishek-effect.tsx
+|   |   |   |   |-- jaladhari.tsx
+|   |   |   |   `-- samagri-world.tsx
+|   |   |   |-- domain/
+|   |   |   |   |-- offering-layout.ts
+|   |   |   |   |-- physical-rituals.ts
+|   |   |   |   |-- placements.ts
+|   |   |   |   `-- ritual-state.ts
+|   |   |   |-- hooks/
+|   |   |   |   `-- use-shrine-ritual-state.ts
+|   |   |   `-- types.ts
+|   |   |-- privacy/
+|   |   |   |-- components/
+|   |   |   |   |-- privacy-preferences.tsx
+|   |   |   |   `-- privacy-provider.tsx
+|   |   |   |-- lib/
+|   |   |   |   `-- consent.ts
+|   |   |   `-- pages/
+|   |   |       |-- cookie-policy.tsx
+|   |   |       `-- privacy-policy.tsx
+|   |   `-- temple/
+|   |       |-- components/
+|   |       |   |-- camera-controller.tsx
+|   |       |   |-- temple-environment.tsx
+|   |       |   |-- temple-lighting.tsx
+|   |       |   |-- temple-pillars.tsx
+|   |       |   `-- temple-scene.tsx
+|   |       `-- domain/
+|   |           `-- camera-layout.ts
+|   |-- integrations/
+|   |   |-- analytics/
+|   |   |   |-- components/
+|   |   |   |   `-- analytics-transport.tsx
+|   |   |   |-- server/
+|   |   |   |   `-- frame-document.ts
+|   |   |   |-- events.ts
+|   |   |   `-- use-clarity-recording.ts
+|   |   `-- monitoring/
+|   |       |-- components/
+|   |       |   `-- site-diagnostics.tsx
+|   |       |-- server/
+|   |       |   `-- sentry.ts
+|   |       |-- diagnostics.ts
+|   |       `-- metrics.ts
+|   |-- lib/
+|   |   |-- images/
+|   |   |   `-- static-image-loader.ts
+|   |   `-- three/
+|   |       |-- reflections.ts
+|   |       `-- types.ts
+|   |-- seo/
+|   |   |-- json-ld.ts
+|   |   |-- metadata.ts
+|   |   `-- public-page-metadata.ts
+|   |-- server/
+|   |   |-- db/
+|   |   |   `-- client.ts
+|   |   |-- http/
+|   |   |   |-- analytics-frame.ts
+|   |   |   |-- audio.ts
+|   |   |   |-- diagnostics.ts
+|   |   |   |-- feedback.ts
+|   |   |   |-- metrics.ts
+|   |   |   |-- murti-preview.ts
+|   |   |   `-- progress.ts
+|   |   |-- repositories/
+|   |   |   |-- metrics.ts
+|   |   |   `-- progress.ts
+|   |   |-- security/
+|   |   |   |-- consent.ts
+|   |   |   |-- headers.ts
+|   |   |   `-- request-security.ts
+|   |   |-- services/
+|   |   |   `-- feedback-delivery.ts
+|   |   `-- validation/
+|   |       `-- progress.ts
+|   |-- styles/
+|   |   `-- globals.css
+|   `-- middleware.ts
+|-- tests/
+|   |-- browser/
+|   |   |-- api-compatibility.spec.ts
+|   |   |-- ganesh-scan.spec.ts
+|   |   |-- guide-progress.spec.ts
+|   |   |-- mobile-layout.spec.ts
+|   |   |-- painted-murtis.spec.ts
+|   |   |-- physical-helpers.ts
+|   |   |-- physical.spec.ts
+|   |   |-- privacy-integration.spec.ts
+|   |   |-- seo-engagement.spec.ts
+|   |   |-- shiva-reference.spec.ts
+|   |   |-- shrines.spec.ts
+|   |   |-- temple.spec.ts
+|   |   `-- webgl-lifecycle.spec.ts
+|   |-- architecture.test.mjs
+|   |-- core.test.mjs
+|   |-- murti-pipeline.test.mjs
+|   |-- physical.test.mjs
+|   `-- privacy.test.mjs
+|-- .env [local; ignored]
+|-- .env.example
+|-- .gitignore
+|-- eslint.config.mjs
+|-- LICENSE
+|-- next-env.d.ts
+|-- next.config.ts
+|-- package-lock.json
+|-- package.json
+|-- playwright.config.ts
+|-- playwright.models.config.ts
+|-- playwright.privacy.config.ts
+|-- playwright.production.config.ts
+|-- postcss.config.mjs
+|-- README.md
+|-- tailwind.config.ts
+|-- TESTING.md
+`-- tsconfig.json

@@ -1,0 +1,3 @@
+
+
+export const infoTitles:Record<string,{en:string;hi:string}>={about:{en:'About Divine Darshan',hi:'Divine Darshan का परिचय'},help:{en:'Application help',hi:'ऐप की सहायता'},privacy:{en:'Privacy policy',hi:'गोपनीयता नीति'},terms:{en:'Terms of use',hi:'उपयोग के नियम'},cookies:{en:'Cookie policy',hi:'कुकी नीति'},contact:{en:'Contact and feedback',hi:'संपर्क और प्रतिक्रिया'},preferences:{en:'Privacy preferences',hi:'गोपनीयता विकल्प'},temple:{en:'Explore the eight shrines',hi:'आठ मंदिर देखें'},guides:{en:'Pooja guidance',hi:'पूजा मार्गदर्शन'},festivals:{en:'Festivals and observances',hi:'पर्व और उत्सव'},'daily-darshan':{en:'Daily darshan',hi:'दैनिक दर्शन'}};

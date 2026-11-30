@@ -1,0 +1,45 @@
+{
+  "deity": "durga",
+  "source": "scripts/sculpt-deities.mjs",
+  "license": "Project-owned geometry; generated surface artwork",
+  "reviewedBy": "Codex: front, back, both sides and both LODs",
+  "iconographyApproved": true,
+  "views": [
+    "front",
+    "back",
+    "left",
+    "right"
+  ],
+  "noInternalOrBackgroundGeometry": true,
+  "accessoriesSeparated": true,
+  "materialsAndUVApproved": true,
+  "forehead": [
+    0.0007660516825254871,
+    0.794006548481376,
+    0.04943773312410438
+  ],
+  "mobileForehead": [
+    0.0007660516825254871,
+    0.794006548481376,
+    0.041070966878773985
+  ],
+  "requiredAccessories": [
+    "trident",
+    "chakra",
+    "sword",
+    "conch",
+    "lotus",
+    "bow",
+    "arrow",
+    "lion"
+  ],
+  "variant": {
+    "id": "painted-parametric-durga",
+    "accessoryMode": "separate",
+    "iconography": "Eight-armed Durga in a peaceful protective temple-sculpture form with a lion beside the integral base. Exactly eight arms; trident, chakra, sword, conch, lotus, bow, arrow and a blessing gesture. Traditional sari, crown and ornaments. Keep weapon grips and lion anatomy coherent. No gore, demon battle scene or aggressive fantasy armour.",
+    "limitations": "Custom parametric sculpture with generated surface artwork. Localized texture projection and simplified anatomy remain; this is not a photogrammetric scan or a hand-sculpted master."
+  },
+  "topology": "Boolean-unioned components remove internal intersections within each named mesh; sacred accessories remain separate.",
+  "textures": "Projected reference-style paint, baked geometry AO, normal and packed roughness/metallic maps.",
+  "paintingPrompt": "assets/murtis/durga-painting-prompt.txt"
+}

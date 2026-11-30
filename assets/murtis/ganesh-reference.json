@@ -1,0 +1,42 @@
+{
+  "deity": "ganesh",
+  "status": "reference_palette_applied_to_existing_scan",
+  "reference": "User-provided Ganesh image in this conversation. Only the front is observed; the back and hidden geometry must be inferred and reviewed.",
+  "artDirection": "Realistic traditionally painted Ganesh murti matching the supplied image: warm peach complexion, yellow-gold dhoti, red shawl, elaborate gold crown and jewellery with red/green stones, red forehead tilak, decorated golden plinth. Detailed front, sides and inferred back; respectful sculptural anatomy, not cartoon or toy-like. Remove the black background and omit the plinth inscription, all lettering and watermarks.",
+  "iconography": "Match the user-provided front-view reference: seated, four-armed Ganesh on an ornate stepped golden throne/plinth. Upper hand on the viewer-left holds an axe; upper hand on the viewer-right holds a pink lotus. Lower viewer-left hand gives abhaya blessing, while lower viewer-right supports a bowl of yellow modaks. Preserve the rounded elephant head, large ears, one intentionally broken tusk, gently curved trunk, peaceful expression, realistic hands and the small mouse at the base. Do not add a noose or put a broken tusk in the blessing hand.",
+  "separateAccessories": [
+    "axe",
+    "lotus",
+    "modak_bowl",
+    "mouse"
+  ],
+  "output": {
+    "format": "glTF 2.0 binary GLB",
+    "desktopTriangles": [
+      20000,
+      40000
+    ],
+    "mobileTriangles": [
+      5000,
+      15000
+    ],
+    "maxTextureDimension": 2048,
+    "maxFileBytes": 3000000,
+    "coordinates": "Y up, +Z forward, ground-centered origin, normalized to one metre high before display scaling",
+    "pbrMaps": [
+      "baseColor",
+      "normal",
+      "roughness",
+      "metallic",
+      "ambientOcclusion"
+    ],
+    "packing": "AO may use the R channel of ORM, roughness G, metallic B. Normal and base color remain separate.",
+    "accessories": "Keep sacred accessories as separately named meshes. Preserve thin bow strings, flute, digits, tusk and jewellery during LOD reduction."
+  },
+  "deliveredGLB": {
+    "desktop": "/models/murtis/ganesh/desktop.glb",
+    "mobile": "/models/murtis/ganesh/mobile.glb"
+  },
+  "exactReferenceGeometryMatch": false,
+  "limitation": "The user reference inspired the paint palette. The original Javanese scan pose and integral carved accessories remain."
+}

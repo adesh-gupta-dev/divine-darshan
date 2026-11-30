@@ -1,0 +1,123 @@
+{
+  "kalash": {
+    "url": "/models/samagri/kalash.glb",
+    "height": 0.8399999737739563,
+    "radius": 0.4300000071525574,
+    "triangles": 4592,
+    "bytes": 211476,
+    "scale": 0.5,
+    "mouth": [
+      -0.37,
+      0.84,
+      0
+    ]
+  },
+  "chandan-bowl": {
+    "url": "/models/samagri/chandan-bowl.glb",
+    "height": 0.10499999672174454,
+    "radius": 0.15000000596046448,
+    "triangles": 832,
+    "bytes": 12684
+  },
+  "bilva-plate": {
+    "url": "/models/samagri/bilva-plate.glb",
+    "height": 0.043330125976353884,
+    "radius": 0.23999999463558197,
+    "triangles": 1152,
+    "bytes": 11776
+  },
+  "flower-basket": {
+    "url": "/models/samagri/flower-basket.glb",
+    "height": 0.13006217777729034,
+    "radius": 0.27000001072883606,
+    "triangles": 1152,
+    "bytes": 12052
+  },
+  "diya": {
+    "url": "/models/samagri/diya.glb",
+    "height": 0.10578162223100662,
+    "radius": 0.1692608743906021,
+    "triangles": 832,
+    "bytes": 15152,
+    "flames": [
+      [
+        0.174,
+        0.113,
+        0
+      ]
+    ]
+  },
+  "aarti-thali": {
+    "url": "/models/samagri/aarti-thali.glb",
+    "height": 0.08848609821870923,
+    "radius": 0.28999999165534973,
+    "triangles": 3648,
+    "bytes": 35740,
+    "flames": [
+      [
+        -0.03518,
+        0.09559000000000001,
+        -0.035
+      ],
+      [
+        0.18481999999999998,
+        0.09559000000000001,
+        -0.035
+      ],
+      [
+        0.07482,
+        0.09559000000000001,
+        0.12
+      ]
+    ]
+  },
+  "bell": {
+    "url": "/models/samagri/bell.glb",
+    "height": 0.4129999876022339,
+    "radius": 0.18000000715255737,
+    "triangles": 2152,
+    "bytes": 20720
+  },
+  "prasad-plate": {
+    "url": "/models/samagri/prasad-plate.glb",
+    "height": 0.043330125976353884,
+    "radius": 0.25999999046325684,
+    "triangles": 1152,
+    "bytes": 11772
+  },
+  "flower": {
+    "url": "/models/samagri/flower.glb",
+    "height": 0.0419999985024333,
+    "radius": 0.08077146857976913,
+    "triangles": 2368,
+    "bytes": 26216
+  },
+  "bilva": {
+    "url": "/models/samagri/bilva.glb",
+    "height": 0.0060000005178153515,
+    "radius": 0.06795936822891235,
+    "triangles": 864,
+    "bytes": 11416
+  },
+  "prasad": {
+    "url": "/models/samagri/prasad.glb",
+    "height": 0.10623561553074978,
+    "radius": 0.05213656835258007,
+    "triangles": 720,
+    "bytes": 9876
+  },
+  "modak": {
+    "url": "/models/samagri/modak.glb",
+    "height": 0.11999999731779099,
+    "radius": 0.050999999046325684,
+    "triangles": 480,
+    "bytes": 7424
+  },
+  "chandan": {
+    "url": "/models/samagri/chandan.glb",
+    "height": 0.02400000031292439,
+    "radius": 0.02500000037252903,
+    "triangles": 440,
+    "bytes": 7516
+  }
+}
