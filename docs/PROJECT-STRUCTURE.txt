@@ -516,4 +516,5 @@ divine-darshan/
 |-- README.md
 |-- tailwind.config.ts
 |-- TESTING.md
-`-- tsconfig.json
+|-- tsconfig.json
+`-- vercel.json

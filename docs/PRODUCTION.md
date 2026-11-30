@@ -57,6 +57,14 @@ The app currently emits `noindex` and robots `Disallow: /`. After deployment and
 
 If a build reports `Invalid environment: NEXT_PUBLIC_ANALYTICS_MODE`, check the hosting environment as well as your local `.env`. The value must be exactly `off`, `ga4`, or `gtm`. Google Tag Manager uses `gtm`; `htm` is a typo. Enter the value without surrounding quotation marks in a hosting dashboard, save it for the relevant deployment environment, then rebuild/redeploy. Editing the ignored local `.env` does not update hosting settings. This configuration error can appear while Next collects `/_not-found` because the root layout reads the shared configuration.
 
+## Vercel deployment
+
+The checked-in `vercel.json` selects the `nextjs` framework, runs `npm run build`, and leaves the output directory on framework defaults. In Vercel project settings, use the repository root (`.`), the Next.js preset and automatic output detection. The Next.js adapter reads the production `distDir` (`.next-production`) from `next.config.ts` and packages prerendered routes, APIs and middleware together.
+
+A project set to **Other** can finish `next build` successfully while publishing only `public/`. This produces Vercel's platform `404 NOT_FOUND` on `/` and `/api/health`, even though the build lists application pages. Correct the framework/output settings and create a new production deployment. Changing settings alone does not rebuild an existing deployment. See [Vercel build configuration](https://vercel.com/docs/builds/configure-a-build).
+
+Keep hosted credentials in Vercel Environment Variables and assign `darshan.adeshgupta.site` to this project's production environment. Verify the live homepage, a shrine, `/api/health`, `/sitemap.xml` and an invalid path after deployment. Local `.env` is ignored by Git and is not uploaded as deployment configuration.
+
 ## Google discovery
 
 1. Add `https://darshan.adeshgupta.site/` as a Search Console **URL-prefix** property. Use the HTML meta token in `SEARCH_CONSOLE_VERIFICATION`, rebuild, deploy and click Verify in the account. Alternatively choose a Domain property and add Google's exact DNS TXT record using your DNS provider. DNS verification does not require an application token.
